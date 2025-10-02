@@ -1,0 +1,11 @@
+{
+    "projectName": "魔音派对", 
+    "projectID": "6831de76421aa909da82e6d9", 
+    "syncEnabled": true, 
+    "excludePatterns": [
+        ".vscode", 
+        ".git", 
+        "EggyAPI.lua"
+    ], 
+    "version": "1.0.0"
+}
